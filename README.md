@@ -6,7 +6,7 @@ A Python package for interacting with Slate SFTP servers.
 You can install Slate SFTP and its dependencies using pip:
 
 ```bash
-pip install git+https://github.com/ikerson/slate_sftp.git
+pip install git+https://github.com/GSU-Analytics/slate_sftp
 ```
 
 ## Installing with Conda
@@ -28,7 +28,7 @@ dependencies:
   - paramiko=3.3.1
   - cryptography=41.0.3
   - pip:
-    - git+https://github.com/ikerson/slate_sftp.git
+    - git+https://github.com/GSU-Analytics/slate_sftp
 ```
 
 ### 2. Create and activate the environment
